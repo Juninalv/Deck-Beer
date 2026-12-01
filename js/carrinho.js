@@ -88,7 +88,7 @@ function adicionarPastelCaipira() {
     return;
   }
 
-  adicionarAoCarrinho(`Pastel Caipira - ${sabor.value}`, 44.9);
+  adicionarAoCarrinho(`Pastel Caipira - ${sabor.value}`, 48.9);
 }
 
 function adicionarPizza(botao) {
@@ -112,7 +112,7 @@ function adicionarPizza(botao) {
     return;
   }
 
-  let preco = 25;
+  let preco = 42.9;
   let nome = "Pizza Rap 10";
 
   const listaSabores = [];
@@ -535,7 +535,7 @@ function adicionarCaipirinha(botao) {
   }
 
   const nome = `Caipirinha ${saborSelecionado.value} com ${bebidaSelecionada.value}`;
-  const preco = 29.9;
+  const preco = 32.9;
 
   adicionarAoCarrinho(nome, preco);
 }
@@ -552,7 +552,7 @@ function adicionarSucoMisto(botao) {
     return;
   }
 
-  adicionarAoCarrinho(`Suco Misto (${sabores.join(" + ")})`, 15);
+  adicionarAoCarrinho(`Suco Misto (${sabores.join(" + ")})`, 18);
 }
 
 atualizarCarrinho();
